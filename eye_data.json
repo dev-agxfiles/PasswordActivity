@@ -1,1 +1,9 @@
-{{code:0}}
+{
+  "code": 0,
+  "data": {
+    "dfpId": "LQiynWAtQtg9W9ZS7Xh+F+U7hn1B1jVWiErXH5806njU6sbrLGKqdPodKX5INBmNT0r1PQzXCR3hJfCaque9Vw==",
+    "exp": "1773008525683",
+    "ver": "0.0.2"
+  },
+  "message": "ok"
+}
